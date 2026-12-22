@@ -1,12 +1,12 @@
 {
   "benchmarks": {
-    "gelu_vectorized_throughput_tokens_sec": 366499.3512,
-    "softmax_numerical_stability_eps": 0.0135,
-    "cosine_scheduler_step_overhead_ns": 34.738
+    "gelu_vectorized_throughput_tokens_sec": 363077.8968,
+    "softmax_numerical_stability_eps": 0.0136,
+    "cosine_scheduler_step_overhead_ns": 35.2164
   },
   "status": "passing",
   "loss_convergence_score": 98.4,
-  "last_evaluated": "2026-12-22T21:26:31Z",
-  "evaluation_cycle": 6446,
-  "telemetry_signature": "2a0a392bcfa3"
+  "last_evaluated": "2026-12-22T21:27:31Z",
+  "evaluation_cycle": 6447,
+  "telemetry_signature": "1027cf695143"
 }
